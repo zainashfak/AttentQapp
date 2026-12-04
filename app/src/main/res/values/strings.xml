@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Attend IQ</string>
+    <string name="tagline">Smart Attendance, Simplified</string>
+
+    <!-- Add or edit your courses here. The Mark Attendance spinner reads this list. -->
+    <string-array name="subjects">
+        <item>Artificial Neural Networks</item>
+        <item>Android Application Development</item>
+        <item>Machine Learning</item>
+        <item>Database Systems</item>
+    </string-array>
+</resources>
